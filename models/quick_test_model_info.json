@@ -1,0 +1,34 @@
+{
+  "model_file": "quick_test_model.keras",
+  "vocab_size": 100,
+  "sequence_length": 32,
+  "train_examples": 1350,
+  "validation_examples": 150,
+  "epochs_requested": 2,
+  "epochs_run": 2,
+  "batch_size": 64,
+  "best_epoch": 1,
+  "best_monitored_loss": 4.383310794830322,
+  "monitored": "val_loss",
+  "random_guess_loss": 4.605170185988092,
+  "seconds": 9.4,
+  "seconds_per_example_epoch": 0.0034735399705392344,
+  "history": {
+    "accuracy": [
+      0.0918518528342247,
+      0.08740741014480591
+    ],
+    "loss": [
+      3.916264533996582,
+      3.532259464263916
+    ],
+    "val_accuracy": [
+      0.03333333507180214,
+      0.02666666731238365
+    ],
+    "val_loss": [
+      4.383310794830322,
+      4.450045585632324
+    ]
+  }
+}

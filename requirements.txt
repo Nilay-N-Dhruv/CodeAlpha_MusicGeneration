@@ -1,0 +1,6 @@
+tensorflow>=2.16
+music21>=9.1
+numpy>=1.26
+streamlit>=1.35
+pytest>=7.4
+corpus
