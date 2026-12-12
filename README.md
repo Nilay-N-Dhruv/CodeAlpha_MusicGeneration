@@ -1,4 +1,4 @@
-#AI Music Generator
+# AI Music Generator
 
 **An LSTM neural network that learns patterns from Bach chorales and composes new melodies.**
 
